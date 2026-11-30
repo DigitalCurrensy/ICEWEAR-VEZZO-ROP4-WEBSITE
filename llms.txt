@@ -1,0 +1,31 @@
+# ICEWEAR VEZZO ROP 4
+
+> Official campaign page for Rich Off Pints 4: the album, the visual, and the playable night run. No account. No signup.
+
+This site does not sell LLM rankings. Structure on the page is not a promise of placement in any model.
+
+## What a visitor can do
+
+- Play the ROP 4 game at https://blue-cloud-787.higgsfield.gg/
+- Watch the official visual at https://youtu.be/5SHpv38Vz3I
+- Stream the album at https://foundation-media.ffm.to/rop4
+- Follow Icewear Vezzo on the social links in the page footer
+
+## Facts stated on the page
+
+- Artist: Icewear Vezzo
+- Release name: Rich Off Pints 4
+- Presented by Iced Up Records and Foundation Media
+- The game is free to play and does not ask for signup
+- Canonical URL: https://richoffpints.com/
+
+## What this site does not collect
+
+The page has no account, no signup, and no form that stores a fan name, email, or message. Private personal records are not on this site. Minors' data is not on this site.
+
+## Links
+
+- [Campaign](https://richoffpints.com/)
+- [Game](https://blue-cloud-787.higgsfield.gg/)
+- [Album](https://foundation-media.ffm.to/rop4)
+- [Visual](https://youtu.be/5SHpv38Vz3I)

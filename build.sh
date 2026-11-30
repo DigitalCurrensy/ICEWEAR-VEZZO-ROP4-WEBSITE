@@ -18,4 +18,6 @@ test "$(count '21c116c7')"       = "0"      # wrong bg video gone
 test "$(count '3e1eb56b')"       = "1"      # correct silent bg video
 grep -q 'richoffpints.com' public/index.html
 
-echo "OK — guards passed"
+bash "$(dirname "$0")/scripts/assemble_public.sh" public
+
+echo "OK: guards passed"

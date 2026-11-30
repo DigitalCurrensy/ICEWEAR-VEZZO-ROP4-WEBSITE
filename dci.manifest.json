@@ -1,0 +1,68 @@
+{
+  "concept_id": 55,
+  "concept_source": "DigitalCurrensy/dci-concept-ledger MASTER.tsv row 55 at 049670cca086fa75bb7c0738ff573dfcd756de7c. Status shipped. Repo column empty. House column none.",
+  "repo": "DigitalCurrensy/ICEWEAR-VEZZO-ROP4-WEBSITE",
+  "vertical": "campaign",
+  "note": "This repo does not import the eleven house packages. Read-only contract review is recorded in the pull request. not-used is an explicit pin, not UNKNOWN.",
+  "houses": [
+    "schema-house",
+    "api-house",
+    "data-house",
+    "model-house",
+    "media-house",
+    "infra-house",
+    "eval-house",
+    "compliance-house",
+    "gtm-house",
+    "ui-house",
+    "ux-house"
+  ],
+  "pinned_shas": {
+    "schema-house": "not-used",
+    "api-house": "not-used",
+    "data-house": "not-used",
+    "model-house": "not-used",
+    "media-house": "not-used",
+    "infra-house": "not-used",
+    "eval-house": "not-used",
+    "compliance-house": "not-used",
+    "gtm-house": "not-used",
+    "ui-house": "not-used",
+    "ux-house": "not-used"
+  },
+  "lane_locks": {
+    "law": [
+      "AGENTS.md",
+      "dci.manifest.json",
+      "docs/s10b/",
+      "ledger/",
+      "tests/"
+    ],
+    "public-surface": [
+      "robots.txt",
+      "sitemap.xml",
+      "llms.txt",
+      "geo/",
+      "scripts/",
+      "docs/aio-geo/"
+    ],
+    "site": [
+      "index.html",
+      "build.sh",
+      "vercel.json",
+      "docs/DEPLOY.md"
+    ],
+    "cms": [
+      "cms/"
+    ],
+    "readme": [
+      "README.md",
+      "LICENSE"
+    ]
+  },
+  "pqc_tls_enabled": false,
+  "rollback_command": "Redeploy the Vercel deployment built from e88ecfeda4bf929794975414d31fa2dc26609cd8. A failed build leaves the previous deployment in place. Local tree: git checkout e88ecfeda4bf929794975414d31fa2dc26609cd8",
+  "ip_deposit": {
+    "none_reason": "Nothing moved to dci-toolkit, schema-house, or agent-skills. The campaign page, The Drop seat, and the public files stay in this repo. The v2.1 product enum has no icewear value, so no schema change was opened from here."
+  }
+}

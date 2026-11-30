@@ -1,0 +1,46 @@
+{
+  "domain": "richoffpints.com",
+  "url": "https://richoffpints.com",
+  "overallScore": 67,
+  "methodologyVersion": "geo-heuristic-v3.5",
+  "confidence": 0.8193497142857143,
+  "isSynthetic": false,
+  "pillars": [
+    {
+      "key": "technical",
+      "label": "Technical Accessibility",
+      "score": 85,
+      "summary": "Crawl access looks healthy with room for explicit AI bot policy."
+    },
+    {
+      "key": "content",
+      "label": "Content Structure",
+      "score": 80,
+      "summary": "Content structure supports passage extraction."
+    },
+    {
+      "key": "schema",
+      "label": "Structured Data",
+      "score": 20,
+      "summary": "Add Organization + page-type JSON-LD that matches the page."
+    },
+    {
+      "key": "authority",
+      "label": "Authority Signals",
+      "score": 79,
+      "summary": "Add evidence density: stats, dates, original claims, sources."
+    },
+    {
+      "key": "presentation",
+      "label": "Presentational Quality",
+      "score": 86,
+      "summary": "How cleanly content is marked up for machines and humans."
+    }
+  ],
+  "recommendations": [
+    "Ship validated Organization + page-type JSON-LD that matches visible content only.",
+    "Measure real AI visibility with buyer prompts after technical fixes: files alone do not equal citations."
+  ],
+  "engine": "remote",
+  "disclaimer": "Public lite audit: structural readiness only. Not an LLM ranking. Rate limited."
+}

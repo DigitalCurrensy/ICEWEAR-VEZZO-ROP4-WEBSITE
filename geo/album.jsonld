@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://richoffpints.com/#website",
+      "url": "https://richoffpints.com/",
+      "name": "ICEWEAR VEZZO ROP 4",
+      "description": "The album is live. The game is playable. Play the ROP 4 night run, watch the visual, stream Rich Off Pints 4.",
+      "publisher": {
+        "@id": "https://richoffpints.com/#label"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://richoffpints.com/#label",
+      "name": "Iced Up Records"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://richoffpints.com/#foundation",
+      "name": "Foundation Media"
+    },
+    {
+      "@type": "MusicAlbum",
+      "@id": "https://richoffpints.com/#album",
+      "name": "Rich Off Pints 4",
+      "url": "https://richoffpints.com/",
+      "image": "https://upload.higgsfield.ai/user_36SLpLHo0MVI10STslhM0wOZWEK/2244481a-643d-4139-b03b-ec907f39fadb.jpg",
+      "byArtist": {
+        "@type": "MusicGroup",
+        "name": "Icewear Vezzo",
+        "sameAs": [
+          "https://www.instagram.com/icewear_vezzo",
+          "https://www.tiktok.com/@icewear.vezzo6",
+          "https://X.com/icewear_vezzo",
+          "https://www.youtube.com/channel/UC00wbhsfrcZAElIw1Q9VRlw",
+          "https://kick.com/icewear-vezzo",
+          "https://open.spotify.com/artist/1ZbmerOthZbxz5eR3c9Mn1?si=VlrSLeDfQRmUvEIKmRmc_Q",
+          "https://music.apple.com/us/artist/icewear-vezzo/514871285"
+        ]
+      },
+      "recordLabel": {
+        "@id": "https://richoffpints.com/#label"
+      }
+    },
+    {
+      "@type": "VideoGame",
+      "@id": "https://richoffpints.com/#game",
+      "name": "ROP 4 night run",
+      "url": "https://blue-cloud-787.higgsfield.gg/",
+      "isAccessibleForFree": true,
+      "description": "Free to play. No signup."
+    }
+  ]
+}
